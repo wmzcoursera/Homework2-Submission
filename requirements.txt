@@ -1,0 +1,37 @@
+# Core scraping
+trafilatura==1.6.3
+beautifulsoup4==4.12.3
+arxiv==2.1.0
+requests==2.31.0
+lxml>=4.9
+feedparser>=6.0
+
+# YouTube captions (no Whisper)
+yt-dlp
+webvtt-py==0.5.1
+
+# NLP & cleaning
+langdetect==1.0.9
+ftfy==6.2.0
+regex==2024.9.11
+
+# Dedup (MinHash)
+datasketch==1.6.5
+numpy>=1.26
+mmh3==4.1.0
+
+# CLI / utils
+typer==0.12.5
+tqdm==4.66.5
+ujson==5.10.0
+pyyaml==6.0.2
+
+# PDF / OCR
+# Use ONE rendering path:
+PyMuPDF==1.24.9          # Option A (recommended)
+# pdf2image==1.17.0      # Option B (requires system poppler)
+
+pdfplumber==0.11.4
+pytesseract==0.3.13
+Pillow==10.4.0
+# pdfminer.six==20240706 # optional explicit pin for pdfplumber

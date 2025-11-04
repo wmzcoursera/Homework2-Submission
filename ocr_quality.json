@@ -1,0 +1,23 @@
+{
+  "total": 3,
+  "processed": 2,
+  "failed": 1,
+  "items": [
+    {
+      "type": "image",
+      "file": "2023weixin_pay.jpg",
+      "pages": 1,
+      "chars": 5152,
+      "output": "pdf_ocr\\2023weixin_pay.txt",
+      "timestamp": "2025-11-03T22:44:46.013482"
+    },
+    {
+      "type": "pdf",
+      "file": "25219153481000354594-电子发票.pdf",
+      "pages": null,
+      "chars": 306,
+      "output": "pdf_ocr\\25219153481000354594-电子发票.txt",
+      "timestamp": "2025-11-03T22:44:46.023455"
+    }
+  ]
+}
